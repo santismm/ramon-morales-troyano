@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "http://www.wikidata.org/entity/Q141640163",
+  "name": "Ramón Morales Troyano",
+  "alternateName": ["Ramon Morales Troyano", "Morales Troyano, Ramón"],
+  "givenName": "Ramón",
+  "familyName": "Morales Troyano",
+  "description": "Abogado, escritor y pintor español (1901-2004), vinculado a Pinto (Madrid), donde su familia fue propietaria del Palacete de los Morales.",
+  "birthDate": "1901-01-10",
+  "deathDate": "2004-03-24",
+  "deathPlace": { "@type": "City", "name": "Madrid", "sameAs": "https://www.wikidata.org/wiki/Q2807" },
+  "homeLocation": { "@type": "City", "name": "Pinto (Madrid)", "sameAs": "https://www.wikidata.org/wiki/Q909718" },
+  "hasOccupation": [
+    { "@type": "Occupation", "name": "Abogado", "sameAs": "https://www.wikidata.org/wiki/Q40348" },
+    { "@type": "Occupation", "name": "Escritor", "sameAs": "https://www.wikidata.org/wiki/Q36180" },
+    { "@type": "Occupation", "name": "Pintor", "sameAs": "https://www.wikidata.org/wiki/Q1028181" },
+    { "@type": "Occupation", "name": "Escultor", "sameAs": "https://www.wikidata.org/wiki/Q1281618" }
+  ],
+  "knowsLanguage": "es",
+  "parent": [
+    { "@type": "Person", "name": "Víctor Morales de la Vega" },
+    { "@type": "Person", "name": "Ángela Troyano" }
+  ],
+  "spouse": { "@type": "Person", "name": "Carmen Valverde Piñal" },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q141640163",
+    "https://datos.bne.es/resource/XX1371333"
+  ],
+  "identifier": [
+    { "@type": "PropertyValue", "propertyID": "Wikidata", "value": "Q141640163" },
+    { "@type": "PropertyValue", "propertyID": "BNE", "value": "XX1371333" }
+  ],
+  "subjectOf": [
+    { "@type": "NewsArticle", "headline": "Entre Pinto y Valdemoro, una revista para la élite", "author": "Agustín Alfaya", "publisher": "Zigzag Digital", "datePublished": "2025-09-23", "url": "https://zigzagdigital.com/art/30218/entre-pinto-y-valdemoro-una-revista-para-la-elite" },
+    { "@type": "NewsArticle", "headline": "Pinto y su historia: El Palacete de los Morales", "author": "Mario Coronas", "publisher": "Zigzag Digital", "datePublished": "2021-03-26", "url": "https://zigzagdigital.com/art/22306/pinto-y-su-historia-el-palacete-de-los-morales" },
+    { "@type": "NewsArticle", "headline": "\"Pintando Pinto. Pasado y presente\": una exposición para redescubrir el patrimonio local", "publisher": "E-pinto", "datePublished": "2025-04-01", "url": "https://e-pinto.com/pintando-pinto-pasado-y-presente-una-exposicion-para-redescubrir-el-patrimonio-local" },
+    { "@type": "NewsArticle", "headline": "Las salas de exposiciones muestran en abril el pasado y presente monumental de Pinto", "publisher": "Ayuntamiento de Pinto", "datePublished": "2025-04-02", "url": "https://www.ayto-pinto.es/-/exposiciones-abril-salas-de-pinto-2025-monumentos" },
+    { "@type": "NewsArticle", "headline": "«Entre Pinto y Valdemoro», una revista humorística y una crónica del verano de 1922", "author": "Mario Coronas", "publisher": "E-pinto", "datePublished": "2025-09-18", "url": "https://e-pinto.com/entre-pinto-y-valdemoro-una-revista-humoristica-y-una-cronica-del-verano-de-1922" },
+    { "@type": "NewsArticle", "headline": "Esquela de D. Ramón Morales Troyano", "publisher": "ABC", "datePublished": "2004-03-27", "url": "https://www.abc.es/archivo/periodicos/abc-madrid-20040327-76.html" },
+    { "@type": "NewsArticle", "headline": "Cumpleaños del día", "publisher": "ABC", "datePublished": "2001-01-10", "url": "https://www.abc.es/archivo/periodicos/abc-madrid-20010110-62.html" }
+  ],
+  "@reverse": {
+    "author": [
+      { "@type": "Book", "name": "Impresiones de mi primer viaje alrededor de la tierra", "datePublished": "1931", "inLanguage": "es", "numberOfPages": 254, "locationCreated": "Madrid", "sameAs": "https://www.wikidata.org/wiki/Q141640332", "url": "https://datos.bne.es/edicion/bimo0001202889.html" },
+      { "@type": "Book", "name": "Un amor en la Rusia del soviet", "inLanguage": "es", "numberOfPages": 171, "locationCreated": "Madrid", "sameAs": "https://www.wikidata.org/wiki/Q141640541", "url": "https://datos.bne.es/edicion/bimo0002298457.html" },
+      { "@type": "Book", "name": "Mis primeros cien años de vida", "datePublished": "2000", "inLanguage": "es", "isbn": "84-89142-41-6", "numberOfPages": 301, "locationCreated": "Madrid", "sameAs": "https://www.wikidata.org/wiki/Q141640412", "url": "https://datos.bne.es/edicion/bimo0001662996.html" }
+    ]
+  }
+}
