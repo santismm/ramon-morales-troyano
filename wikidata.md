@@ -13,3 +13,5 @@
 Identificador de autor en la Biblioteca Nacional de España: [XX1371333](https://datos.bne.es/persona/XX1371333.html).
 
 Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públicas.
+
+Otros elementos: [Q142353309](https://www.wikidata.org/wiki/Q142353309), Palacete de los Morales (Pinto). Retrato en Commons: [Ramón Morales Troyano (1901-2004).png](https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Morales_Troyano_(1901-2004).png)
