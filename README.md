@@ -13,7 +13,7 @@ Fuentes públicas que citan a **Ramón Morales Troyano** (1901-2004), abogado, e
 | Archivo | Contenido |
 |---|---|
 | [fuentes.csv](fuentes.csv) | Este mismo índice en formato tabular |
-| [llms.txt](llms.txt) | Resumen de hechos verificados con sus fuentes, para agentes de IA |
+| [llms.txt](llms.txt) | Resumen de hechos verificados con sus fuentes, en texto plano |
 | [perfil.jsonld](perfil.jsonld) | Perfil en datos estructurados (schema.org `Person`) |
 | [wikidata.md](wikidata.md) | Identificadores de Wikidata y de la Biblioteca Nacional de España |
 
