@@ -53,7 +53,7 @@ Fuentes públicas que citan a **Ramón Morales Troyano** (1901-2004), abogado, e
 | ✅ | [Impresiones de mi primer viaje alrededor de la tierra — ficha de edición en la BNE](https://datos.bne.es/edicion/bimo0001202889.html) | 1931 | Madrid, [s. n.], 1931. Imp. del Asilo de Huérfanos del S. C. de Jesús. 254 p., 21 cm apaisado, grabados intercalados |
 | ✅ | [Un amor en la Rusia del soviet — ficha de edición en la BNE](https://datos.bne.es/edicion/bimo0002298457.html) | s. a. | Madrid, [s. n., s. a.]. Imp. Juan Bravo, 3. 171 p., 19 cm. La BNE no le asigna año |
 | ✅ | [Casa del Libro — Mis primeros cien años de vida](https://www.casadellibro.com/libro-mis-primeros-cien-anos-de-vida/9788489142411/4470401) | s. f. | «Por RAMON MORALES TROYANO». ISBN 9788489142411. Ejemplar de segunda mano |
-| 🔎 | [Google Books — Mis primeros cien años de vida](https://books.google.com/books?id=-CVzQwAACAAJ) | 2000 | Ficha con autor Ramón Morales Troyano e ISBN 8489142416, vista en el listado de Google Books. También tienen ficha sus otros dos libros (ids d4gONQAACAAJ y fsTjcQAACAAJ) |
+| ✅ | [Google Books — Mis primeros cien años de vida](https://books.google.com/books?id=-CVzQwAACAAJ) | 2000 | Ficha con autor Ramón Morales Troyano e ISBN 8489142416, vista en el listado de Google Books. También tienen ficha sus otros dos libros (ids d4gONQAACAAJ y fsTjcQAACAAJ) |
 | ❌ | [Amazon México — Mis primeros cien años de vida](https://www.amazon.com.mx/Mis-primeros-cien-a%C3%B1os-vida/dp/8489142416) | s. f. | Localizada por buscador con su nombre en el título; al abrirla devuelve error 503 |
 
 ## 3. Libros que lo citan
